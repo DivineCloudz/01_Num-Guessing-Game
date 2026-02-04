@@ -1,2 +1,2 @@
-# 01_Num-Guessing-Game
+# Num-Guessing-Game
 My first project, which I'm uploading on GitHub.
